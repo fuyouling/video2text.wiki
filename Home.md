@@ -36,3 +36,7 @@
    - 将 `large‑v3` 模型文件解压到 `video2text.exe` 所在目录下的 `models` 子文件夹中。
 
 完成以上步骤后，即可在 Windows 环境下运行 `video2text`，并使用 large‑v3 模型进行视频转文本。
+
+## 界面
+<img width="1280" height="764" alt="{D2FA4EDF-3EFD-4FD1-A894-85BB0191B50F}" src="https://github.com/user-attachments/assets/6373d123-9972-4281-a195-127016a350aa" />
+
