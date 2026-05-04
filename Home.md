@@ -38,6 +38,6 @@
 完成以上步骤后，即可在 Windows 环境下运行 `video2text`，并使用 large‑v3 模型进行视频转文本。
 
 ## 界面
-<img width="903" height="624" alt="{D4FD6F14-7B62-414A-9288-2A803A5CD15F}" src="https://github.com/user-attachments/assets/6b058f6d-2374-4d30-8f20-ada099e8918c" />
+<img width="903" height="623" alt="{F48F2968-2F72-4EB8-9C8F-24199361A432}" src="https://github.com/user-attachments/assets/16813874-6eff-41ef-9051-17c3932a0d65" />
 
 
