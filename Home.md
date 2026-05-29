@@ -543,6 +543,6 @@ video_dir = video             # 视频目录
 
 
 ## 界面
-<img width="903" height="623" alt="{F48F2968-2F72-4EB8-9C8F-24199361A432}" src="https://github.com/user-attachments/assets/16813874-6eff-41ef-9051-17c3932a0d65" />
+<img width="903" height="624" alt="{5EEDC504-AA79-451D-9EC2-FAEBFDA2B769}" src="https://github.com/user-attachments/assets/41f228f5-88da-44de-916f-370cd052c3df" />
 
 
