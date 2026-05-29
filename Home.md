@@ -1,7 +1,17 @@
-# Windows 安装教程
+# 本地视频转文字完全免费教程：video2text实现离线语音转写+AI智能总结
 
-本文档提供在 Windows 系统上安装打包好的 `video2text` 程序的完整步骤。
+> 找了下本地视频转文字的工具,都是各种限制,于是自己写了个自用的工具
 
+- 完全免费，无时长限制
+- 基于 Whisper large-v3，精准实用
+- 集成 Ollama / NVIDIA 大模型，自动生成摘要
+- 图形界面 + 命令行，Windows 绿色版
+- 支持 Windows 10/11（64位）
+- NVIDIA 显卡自动加速（显存 >= 6GB）
+- 一键转写 + 总结，输出 TXT/SRT/VTT/JSON
+- 完全开源，源代码：[video2text GitHub 仓库（本地视频转文字工具）](https://github.com/fuyouling/video2text)
+
+**最终效果**：选择一个视频，点一下按钮，得到 TXT 文件 + Markdown 摘要。
 ---
 
 ## 一、安装前的准备：系统要求与组件
@@ -382,9 +392,11 @@ temperature = 0.0             # 温度参数
 compute_type = float16        # 计算类型: float16/int8/float32/int8_float16
 num_workers = 1               # 工作线程数
 vad_filter = True             # VAD 过滤
+condition_on_previous_text = True  # 是否基于前文进行转写（提高连贯性）
+word_timestamps = False       # 是否生成单词级时间戳
 
 [summarization]
-provider = ollama             # 服务商: ollama/nvidia
+provider = nvidia             # 服务商: ollama/nvidia/zhipu
 ollama_url = http://127.0.0.1:11434  # Ollama 服务地址
 model_name = qwen2.5:7b-instruct-q4_K_M  # 模型名称
 max_length = 10000            # 最大生成长度
@@ -400,18 +412,27 @@ nvidia_frequency_penalty = 0.0
 nvidia_presence_penalty = 0.0
 nvidia_mode = multi           # NVIDIA 模式: single(单线程)/multi(多线程并发)
 nvidia_thread_count = 5       # 多线程模式下的并发线程数
-nvidia_stream = true          # 是否启用流式输出（仅单线程模式有效）
+nvidia_stream = false         # 是否启用流式输出（仅单线程模式有效）
+zhipu_model = glm-4.7         # 智谱模型名称
+zhipu_max_tokens = 65536      # 智谱最大生成长度
+zhipu_temperature = 1.0       # 智谱温度参数
+zhipu_mode = single           # 智谱模式: single(单线程)/multi(多线程并发)
+zhipu_stream = true           # 智谱是否启用流式输出（仅单线程模式有效）
+zhipu_thread_count = 5        # 智谱多线程模式下的并发线程数
 
 [preprocessing]
 audio_sample_rate = 16000     # 音频采样率
 audio_channels = 1            # 音频声道数
 max_chunk_duration = 300      # 最大切片时长（秒）
 supported_video_formats = .mp4,.avi,.mov,.mkv,.flv,.wmv,.webm,.ts,.mts,.m4v,.3gp,.mpeg,.mpg,.vob,.ogv,.rm,.rmvb
+supported_audio_formats = .mp3,.wav,.flac,.aac,.ogg,.m4a,.wma  # 支持的音频格式
 
 [output]
 output_dir = output           # 默认输出目录
 transcript_format = txt       # 转写格式（可逗号分隔: txt,srt,vtt,json）
 summary_format = md           # 摘要格式: txt/md
+mirror_enabled = False        # 是否启用镜像输出（同时保存到源文件目录）
+mirror_depth = 1              # 镜像输出时保留的目录层级数
 
 [network]
 proxy =                       # 代理地址（用于 HuggingFace 模型下载）
@@ -420,6 +441,11 @@ proxy =                       # 代理地址（用于 HuggingFace 模型下载�
 models_dir = models           # 模型目录
 logs_dir = logs               # 日志目录
 video_dir = video             # 视频目录
+
+[text_processing]
+max_gap = 2.0                 # 文本合并的最大间隔（秒）
+min_length = 50               # 最小文本长度
+filler_words = 嗯,啊,呃,嗯嗯,啊啊  # 需要过滤的填充词
 
 ```
 
@@ -540,6 +566,7 @@ video_dir = video             # 视频目录
 | `error.log` | ERROR | 错误日志，10MB 轮转，保留 30 份 |
 
 失败的任务会额外记录到 `logs/fail_log.log`，包含时间戳、操作模式、视频名称和错误信息。程序崩溃时会写入 `logs/crash.log`，未捕获的线程异常会写入 `logs/thread_error.log`。
+
 
 
 ## 界面
