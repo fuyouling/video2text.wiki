@@ -548,6 +548,7 @@ filler_words = 嗯,啊,呃,嗯嗯,啊啊  # 需要过滤的填充词
 失败的任务会额外记录到 `logs/fail_log.log`，包含时间戳、操作模式、视频名称和错误信息。程序崩溃时会写入 `logs/crash.log`，未捕获的线程异常会写入 `logs/thread_error.log`。
 
 ## 界面
-<img width="903" height="624" alt="{5EEDC504-AA79-451D-9EC2-FAEBFDA2B769}" src="https://github.com/user-attachments/assets/41f228f5-88da-44de-916f-370cd052c3df" />
+<img width="903" height="624" alt="{7B094255-2F52-433B-A2AF-AB4F4192043A}" src="https://github.com/user-attachments/assets/754586d1-352c-45f2-8054-8cb8b62e8133" />
+
 
 
