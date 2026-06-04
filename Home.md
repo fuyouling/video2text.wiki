@@ -1,17 +1,20 @@
-# 本地视频转文字完全免费教程：video2text实现离线语音转写+AI智能总结
+## 摘要
 
-> 找了下本地视频转文字的工具,都是各种限制,于是自己写了个自用的工具
+> 找了下本地视频转文字的工具,都是各种限制,于是自己写了个自用的工具,如果帮助到您,请给个 star 吧!
 
 - 完全免费，无时长限制
 - 基于 Whisper large-v3，精准实用
 - 集成 Ollama / NVIDIA 大模型，自动生成摘要
-- 图形界面 + 命令行，Windows 绿色版
-- 支持 Windows 10/11（64位）
-- NVIDIA 显卡自动加速（显存 >= 6GB）
+- 图形界面 + 命令行，Windows 绿色版已打包
+- 可批量选择文件转写成文本和总结摘要，摘要可markdown格式查看
 - 一键转写 + 总结，输出 TXT/SRT/VTT/JSON
 - 完全开源，源代码：[video2text GitHub 仓库（本地视频转文字工具）](https://github.com/fuyouling/video2text)
 
-**最终效果**：选择一个视频，点一下按钮，得到 TXT 文件 + Markdown 摘要。
+## 界面
+### 主界面GUI
+![](https://github.com/user-attachments/assets/754586d1-352c-45f2-8054-8cb8b62e8133)
+
+
 ---
 
 ## 一、安装前的准备：系统要求与组件
@@ -546,9 +549,6 @@ filler_words = 嗯,啊,呃,嗯嗯,啊啊  # 需要过滤的填充词
 | `error.log` | ERROR | 错误日志，10MB 轮转，保留 30 份 |
 
 失败的任务会额外记录到 `logs/fail_log.log`，包含时间戳、操作模式、视频名称和错误信息。程序崩溃时会写入 `logs/crash.log`，未捕获的线程异常会写入 `logs/thread_error.log`。
-
-## 界面
-<img width="903" height="624" alt="{7B094255-2F52-433B-A2AF-AB4F4192043A}" src="https://github.com/user-attachments/assets/754586d1-352c-45f2-8054-8cb8b62e8133" />
 
 
 
