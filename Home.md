@@ -605,6 +605,13 @@ OpenAI 官方发布的模型（如 `openai/whisper-large-v3`、`openai/whisper-l
 
 该模型在全精度下与 large-v3 准确率接近，但体积和显存占用显著降低，适合对速度敏感的场景。
 
+123网盘已上传
+```
+『来自123云盘用户喵王龙的分享』faster-whisper-large-v3-turbo-ct2.zip
+链接：https://1840674647.share.123pan.cn/123pan/7CfNTd-TD8dh?pwd=1234#
+提取码：1234
+```
+
 #### 模型部署与配置
 
 1. 将下载好的 CT2 模型文件夹放置到程序目录下的 `models\` 中，确保目录结构完整：
@@ -640,4 +647,3 @@ OpenAI 官方发布的模型（如 `openai/whisper-large-v3`、`openai/whisper-l
 - **多模型切换**：`models/` 目录下可同时存放多个模型文件夹，修改 `config.ini` 中的 `model_path` 即可立即切换，无需额外复制操作。
 - **自动下载**：若配置的模型路径不存在，程序会尝试从 Hugging Face 自动下载，但同样要求模型本身提供 CTranslate2 格式的权重文件。
 - **磁盘空间**：不同模型体积差异较大（large-v3 约 3 GB，large-v3-turbo 约 1.5 GB），请根据磁盘容量选择。
-
