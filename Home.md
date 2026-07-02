@@ -72,7 +72,7 @@ video2text 本地视频转文字工具的安装包体积较大，已上传至 12
 | 组件 | 大小 | 是否下载 |
 |------|------|------|
 | video2text 程序包 | ~3 GB | 必须 |
-| `large-v3` 语音转文字模型 | ~3 GB | 可选，建议下载，自己有其它模型也行,其 Hugging Face 主页 [`Systran`](https://huggingface.co/Systran) |
+| `large-v3` 语音转文字模型 | ~3 GB | 可选，建议下载，自己下载其它模型也行,其 Hugging Face 主页 [`Systran`](https://huggingface.co/Systran) |
 | Ollama 安装包和本地模型（`qwen2.5:7b`） | ~6 GB | 可选，看总结用不用 Ollama ,[官网](https://ollama.com/)|
 
 > 请使用支持保留目录结构的解压工具（如 **7-Zip** 或 **Bandizip**）解压压缩包，确保文件夹结构完整。
