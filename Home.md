@@ -1,8 +1,8 @@
-2. 系统要求
+**1. 系统要求**
 
 在安装 video2text 这一本地视频转文字工具前，请先确认你的电脑满足以下条件。
 
-2.1 最低配置与推荐配置
+**1.1 最低配置与推荐配置**
 
 | 项目 | 最低要求 | 推荐配置 |
 |------|---------|---------|
@@ -13,7 +13,7 @@
 
 > **注意**：AMD 显卡暂不支持 GPU 加速。
 
-2.2 需要下载哪些文件
+**1.2 需要下载哪些文件**
 
 下载 release 压缩包后，程序首次运行时会自动从 Hugging Face 拉取转写语音模型，依赖包已随压缩包内置。
 
@@ -22,9 +22,9 @@
 - [faster-whisper-large-v3-turbo-ct2](https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2)（转写语音模型）
 - [cuBLAS.and.cuDNN_CUDA12_win_v3.7z](https://github.com/Purfview/whisper-standalone-win/releases/tag/libs)（GPU 加速依赖库）
 
-若自动拉取失败，下载 release 压缩包后需手动放置以上两项：模型文件夹放于 `models` 目录（见 3.1 第二步），`cuBLAS.and.cuDNN_CUDA12_win_v3.7z` 需解压到 `libs` 目录（见 3.1 第一步）。
+若自动拉取失败，下载 release 压缩包后需手动放置以上两项：模型文件夹放于 `models` 目录（见 2.1 第二步），`cuBLAS.and.cuDNN_CUDA12_win_v3.7z` 需解压到 `libs` 目录（见 2.1 第一步）。
 
-2.3 转写模型选择
+**1.3 转写模型选择**
 
 下表为同一批视频在 NVIDIA GeForce RTX 4060 Laptop GPU 上的实测平均转写时间（按每分钟音频折算）：
 
@@ -35,11 +35,11 @@
 
 turbo 模型速度约为 large-v3 的 4倍，准确率接近比 large-v3 低一些，显存占用更低，适合大批量转写。
 
-3. 手动安装
+**2. 手动安装**
 
 以下按顺序介绍 video2text 本地视频转文字工具的完整安装流程。
 
-3.1 部署 video2text 本地视频转文字程序
+**2.1 部署 video2text 本地视频转文字程序**
 
 **第一步：解压程序包**
 
@@ -102,11 +102,11 @@ D:\video2text\models\
 
 > 放好模型后就可以使用视频转文本功能了。
 
-3.2 总结模型安装
+**2.2 总结模型安装**
 
 video2text 支持两种总结服务：NVIDIA 在线模型和本地 Ollama 模型，按需选择其一即可。配置步骤`设置>编辑配置>总结>单选框选择`
 
-#3.2.1 NVIDIA 在线（使用在线 NVIDIA 模型总结）
+**2.2.1 NVIDIA 在线（使用在线 NVIDIA 模型总结）**
 
 需要先在 [NVIDIA Build](https://build.nvidia.com/) 注册账号并创建 API Key（目前大部分模型免费使用）。获取 Key 后在程序目录下新建一个名为 `.env` 的文本文件（注意文件名以点开头，无扩展名）。用记事本打开，按需添加以下内容：
 
@@ -117,7 +117,7 @@ NVIDIA_API_KEY=nvapi-你的API密钥
 
 保存文件。程序启动时会自动读取该文件中的环境变量。API Key 也可以通过系统环境变量设置，效果相同（系统环境变量优先级高于 `.env` 文件）。NVIDIA 提供有很多免费的模型，如果网络访问有问题需要自行解决。
 
-3.2.2 安装 Ollama（使用本地模型总结）
+**2.2.2 安装 Ollama（使用本地模型总结）**
 
 Ollama 是一个本地大语言模型运行框架，video2text 使用它来生成文本摘要。
 
@@ -151,7 +151,7 @@ C:\Users\你的用户名\.ollama\
 # Ollama API Key（使用带认证的 Ollama 服务时可选配置）
 OLLAMA_API_KEY=你的API密钥
 ```
-3.3 验证安装是否成功
+**2.3 验证安装是否成功**
 
 完成以上所有步骤后，按顺序验证各组件是否正常工作：
 1. **启动 video2text**：
