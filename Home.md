@@ -1,12 +1,3 @@
-> 如果你觉得有用，欢迎在 GitHub 上给个 Star！
-
-- 完全免费，无时长限制，可批量转写视频和音频
-- 基于 faster-whisper，高准确率
-- 集成 Ollama / NVIDIA 大模型，自动生成摘要
-- 图形界面 + 命令行，Windows 绿色版已打包
-- 批量转写 + 总结，输出 TXT/SRT/VTT/JSON
-- 完全开源：[video2text GitHub 仓库](https://github.com/fuyouling/video2text)
-
 ## 一、界面
 ### 主界面GUI
 - **仅转写**：提取语音，可输出文字,可保存成多种格式文件
