@@ -1,14 +1,17 @@
 # 主界面
-<img width="1280" height="764" alt="{A8DE0B27-BC09-4946-88DA-32BBBC7C8CC2}" src="https://github.com/user-attachments/assets/bd10bfc4-9234-4672-84e9-e4fe3c6cfdb2" />
+
+<img width="1280" height="764" alt="{FDE842F6-DE56-4F58-884F-1DC96AA2804E}" src="https://github.com/user-attachments/assets/444687f6-302c-4b76-be40-9c5a595a0151" />
+
 
 # 音视频选择
 
-<img width="752" height="473" alt="{366624E9-109D-4BC3-BCD4-61EB0AFF7955}" src="https://github.com/user-attachments/assets/a63a7935-7fc4-49f3-9abc-9a59ec8d2b04" />
+<img width="752" height="473" alt="{D0B98D81-AFF1-4201-B3BE-4EC72E8AC0FB}" src="https://github.com/user-attachments/assets/ed87e19a-e302-4a49-8319-d7ed8796ed5c" />
 
 
 # 结果查看,markdown格式渲染
 
-<img width="1280" height="764" alt="{60AE8FC8-35C5-4AFC-B34F-6BBC7CE50FAD}" src="https://github.com/user-attachments/assets/e974950b-683c-4a84-8543-045c47d751e0" />
+<img width="752" height="473" alt="{D0B98D81-AFF1-4201-B3BE-4EC72E8AC0FB}" src="https://github.com/user-attachments/assets/b4bd6b56-0f3f-42d2-8488-23319c5e4771" />
+
 
 # 结果查看,书签功能
 
