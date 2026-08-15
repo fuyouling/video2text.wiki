@@ -1,1 +1,1 @@
-please go to ![video2ext docs](https://video2text.dpdns.org/en/docs/)
+please go to [video2ext docs](https://video2text.dpdns.org/en/docs/)
